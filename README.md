@@ -5,7 +5,7 @@ A Markdown edition of the book by Francisco J Ballesteros.
 | Language | Read | Status |
 |---|---|---|
 | English (original) | [original/](original/README.md) | Done |
-| 简体中文 | [zh-CN/](zh-CN/README.md) | In progress |
+| 简体中文 | [zh-CN/](zh-CN/README.md) | Done |
 
 Converted from the author's troff sources at
 [fjballest/9intro](https://github.com/fjballest/9intro) (2009 final edition).\

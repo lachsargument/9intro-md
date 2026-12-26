@@ -164,5 +164,5 @@ Plan 9 is Copyright © 2002 Lucent Technologies Inc. All Rights Reserved.
   - [14.6. 身份切换](14.md#146-身份切换)
   - [14.7. 账户与密钥](14.md#147-账户与密钥)
   - [14.8. 接下来做什么？](14.md#148-接下来做什么)
-- 参考文献（待翻译）
-- 后记（待翻译）
+- [参考文献](15-references.md)
+- [后记](16-postscript.md)
