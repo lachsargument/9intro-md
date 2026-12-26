@@ -4,8 +4,8 @@
 操作系统抽象导论<br>
 <br>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="../../figures/glenda-dark.svg">
-<img src="../../figures/glenda.svg" alt="Glenda" height="72">
+<source media="(prefers-color-scheme: dark)" srcset="../figures/glenda-dark.svg">
+<img src="../figures/glenda.svg" alt="Glenda" height="72">
 </picture><br>
 <br>
 基于贝尔实验室的 Plan 9
@@ -15,7 +15,7 @@
 
 <p align="center">
 <i>Francisco J Ballesteros</i><br>
-<i>胡安·卡洛斯国王大学（Universidad Rey Juan Carlos）</i>
+<i>胡安·卡洛斯国王大学</i>
 </p>
 
 <br><br><br>
