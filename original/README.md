@@ -28,7 +28,7 @@ Plan 9 is Copyright © 2002 Lucent Technologies Inc. All Rights Reserved.
 
 <br><br><br>
 
-<p align="center"><i>To my wife</i></p>
+<p align="center">To my wife</p>
 
 <br><br><br>
 

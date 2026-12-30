@@ -27,7 +27,7 @@ Plan 9 is Copyright © 2002 Lucent Technologies Inc. All Rights Reserved.
 
 <br><br><br>
 
-<p align="center"><i>献给我的妻子</i></p>
+<p align="center">献给我的妻子</p>
 
 <br><br><br>
 
